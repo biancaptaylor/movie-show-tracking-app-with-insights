@@ -1,0 +1,7 @@
+# This repository holds only the tester prototype, in docs/.
+# Everything else in this folder is the working project and stays local.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+.DS_Store
