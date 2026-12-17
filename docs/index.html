@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
 <meta name="theme-color" content="#14131c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="tivi">
 <title>tivi — prototype</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1366,6 +1373,20 @@ html.fpon .app,html.fpon .aura{visibility:hidden}
 .ov.out .sheet{animation:down .22s var(--ease-in) forwards}
 @keyframes fadeout{to{opacity:0}}
 @keyframes down{to{transform:translateY(100%)}}
+
+.aura.off i,body:has(.ov) .aura i,body:has(.ov) .rcover>i{animation-play-state:paused}
+@media (hover:none) and (pointer:coarse){
+  body::after{display:none}
+  .nav{background:#1d1b2bf5}
+  .ov{background:#08070dc2}
+  .sheet>.dx{background:#1d1b2be6}
+  .rfab{background:#2a2740fa}
+  .nav,.ov,.sheet>.dx,.ib.glass,.rfab{-webkit-backdrop-filter:none;backdrop-filter:none}
+  .aura .a4{display:none}
+  .aura .a1{animation-duration:20s}
+  .aura .a2{animation-duration:24s}
+  .aura .a3{animation:au3 27s ease-in-out infinite alternate}
+}
 </style>
 </head>
 <body>
